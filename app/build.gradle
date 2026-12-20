@@ -1,0 +1,22 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.yurik11399.drowser.overlay"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.yurik11399.drowser.overlay"
+        minSdk 31
+        targetSdk 31
+        versionCode 1
+        versionName "0.1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
